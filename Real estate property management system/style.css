@@ -1,0 +1,100 @@
+html body{
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to right, #094dc2, #e6e8ec);
+}
+    .image img{
+        width: 50%;
+        height: 500px;  
+        object-fit: cover;
+    }
+    .text{
+        width:300%;
+        height:200%;
+        background-color:rgba(68, 100, 148, 0.678);
+    }
+    .align{
+        text-align: center;
+    }
+    .form button{
+        padding: 20px 40px;
+        border: none;
+        background: rgba(9, 99, 190, 0.678);
+        color: rgb(13, 72, 99);
+        font-size: 15px;
+        cursor: pointer;
+        gap: 30px;
+    }
+    .form-section input{
+        width: 200px;
+        padding: 16px;
+        text-align: center;
+    }
+    .container{
+        text-align: center;
+    }
+    .input{
+        display: block;
+        margin: 15px auto;
+        width: 300px;
+        padding: 8px;
+    }
+    .button{
+        display: block;
+        margin: 15px auto;
+        padding: 20px 40px;
+        background-color: rgb(1, 11, 20);
+        color: rgb(190, 110, 19);
+        border: none;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    .form-section {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+        gap: 20px;
+        width: 100%;
+    }
+    .submit{
+        display: block;
+        margin: 20px auto;
+        padding: 10px 20px;
+    }
+     .tenant-form{
+        display: flex;
+        margin-top: 25px;
+        justify-content: center;
+        gap: 30px;
+     }
+     .tenant-form input{
+        padding: 8px;
+        width: 180px;
+     }
+     .form{
+        display:flex;
+        flex-wrap:wrap;
+     }
+     .text h4{
+        font-size: 20px;
+     }
+     h2,h3{
+        front-size: 30px;
+     }
+     input{
+        front-size: 18px;
+     }
+     button{
+        front-size: 25px;
+        padding: 10px 20px; 
+    }
+    body{
+        font-size: 25px;
+    }
+    label{
+        display: block;
+        margin-bottom: 5px;
+    }
+    h4{
+        font-size: 25px;
+    }
